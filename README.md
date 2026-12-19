@@ -29,7 +29,7 @@ A RESTful healthcare backend built using Django, Django REST Framework, and Post
 
 ```bash
 git clone https://github.com/Asheeellll/healthcare-backend.git
-cd healthcare_backend
+cd healthcare-backend
 ```
 
 ### 2. Create and activate a virtual environment
